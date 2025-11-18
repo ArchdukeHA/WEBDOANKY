@@ -1,0 +1,1 @@
+Lỗi thực thi DELETE cho ID 1: Cannot delete or update a parent row: a foreign key constraint fails (`webphp`.`chitiethoadon`, CONSTRAINT `chitiethoadon_ibfk_2` FOREIGN KEY (`id_sp`) REFERENCES `sanpham` (`id_sp`))Lỗi xóa sản phẩm ID 1: 
